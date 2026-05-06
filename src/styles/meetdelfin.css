@@ -1,0 +1,60 @@
+.meet-delfin-section {
+  background-color: var(--color-white);
+  padding: var(--spacing-section-v) 0;
+}
+
+.meet-delfin-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: center;
+}
+
+.meet-delfin-text {
+  max-width: 600px;
+}
+
+.meet-delfin-text h2 {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  letter-spacing: var(--letter-spacing-tight);
+  margin-bottom: 24px;
+}
+
+.meet-delfin-text p {
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-body);
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.meet-delfin-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.meet-delfin-logo {
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  /* subtle drop shadow so it pops off the white background */
+  filter: drop-shadow(0 12px 40px rgba(5, 191, 219, 0.22));
+}
+
+@media (min-width: 1024px) {
+  .meet-delfin-logo {
+    width: 380px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .meet-delfin-layout {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

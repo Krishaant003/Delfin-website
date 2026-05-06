@@ -1,0 +1,81 @@
+.footer {
+  background-color: var(--color-deep-ocean);
+  color: var(--color-white);
+  padding: clamp(60px, 8vw, 100px) 0 40px;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.footer-tagline {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-tight);
+  color: var(--color-white);
+  max-width: 600px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-nav a {
+  color: var(--color-light-teal);
+  text-decoration: none;
+  font-size: var(--font-size-secondary);
+  transition: color var(--transition-btn);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.footer-nav a:hover {
+  color: var(--color-white);
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-logo img {
+  height: 64px;
+  width: auto;
+  filter: drop-shadow(0 4px 16px rgba(5, 191, 219, 0.25));
+}
+
+.footer-brand-name {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  letter-spacing: var(--letter-spacing-tight);
+  line-height: 1;
+}
+
+.footer-divider {
+  width: 48px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--color-bright-teal), transparent);
+  border: none;
+  margin: 0;
+}
+
+.footer-copy {
+  font-size: var(--font-size-caption);
+  color: var(--color-muted-teal);
+  margin-top: 8px;
+}

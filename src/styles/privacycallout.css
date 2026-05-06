@@ -1,0 +1,24 @@
+.privacy-section {
+  background-color: var(--color-deep-ocean);
+  color: var(--color-white);
+  padding: clamp(60px, 8vw, 120px) 0;
+  text-align: center;
+}
+
+.privacy-primary {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--letter-spacing-tight);
+  margin-bottom: 24px;
+}
+
+.privacy-secondary {
+  font-family: var(--font-body);
+  font-size: clamp(18px, 2.2vw, 26px);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-bright-teal);
+  line-height: var(--line-height-heading);
+}

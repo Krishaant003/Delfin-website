@@ -1,0 +1,211 @@
+/* Delfin Global Styles */
+
+/* ===== CSS Reset ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Base ===== */
+html {
+  scroll-behavior: smooth;
+  cursor: default;
+}
+
+/* Prevent text-cursor on all non-interactive elements */
+body, p, h1, h2, h3, h4, h5, h6, span, div, section, article, header, footer, nav, li, ul, ol {
+  cursor: default;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-body);
+  font-size: var(--font-size-body);
+  background-color: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== Layout ===== */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+  background-color: var(--color-bright-teal);
+  color: var(--color-deep-ocean);
+  padding: 14px 32px;
+  border-radius: var(--border-radius-btn);
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-semibold);
+  font-size: 15px;
+  letter-spacing: 0.01em;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color var(--transition-btn), color var(--transition-btn),
+              box-shadow var(--transition-btn), transform var(--transition-btn);
+  min-width: 44px;
+  min-height: 44px;
+  box-shadow: 0 2px 12px rgba(5, 191, 219, 0.28);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-ocean-teal);
+  color: var(--color-white);
+  box-shadow: 0 4px 20px rgba(8, 131, 149, 0.36);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-bright-teal);
+  padding: 13px 30px;
+  border-radius: var(--border-radius-btn);
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-semibold);
+  font-size: 15px;
+  border: 2px solid var(--color-bright-teal);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color var(--transition-btn), color var(--transition-btn),
+              border-color var(--transition-btn), transform var(--transition-btn);
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-bright-teal);
+  color: var(--color-deep-ocean);
+  transform: translateY(-1px);
+}
+
+/* ===== Icon Container ===== */
+.icon-container {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: var(--color-light-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ===== Card ===== */
+.card {
+  background-color: var(--color-white);
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--spacing-card-padding);
+  transition: box-shadow var(--transition-btn);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* ===== Section Title ===== */
+.section-title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--letter-spacing-tight);
+  margin-bottom: 52px;
+  text-align: center;
+}
+
+/* ===== Skip Link ===== */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  padding: 8px 16px;
+  background-color: var(--color-bright-teal);
+  color: var(--color-deep-ocean);
+  z-index: 9999;
+  text-decoration: none;
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ===== Focus Visible ===== */
+*:focus-visible {
+  outline: 2px solid var(--color-bright-teal);
+  outline-offset: 2px;
+}
+
+/* Restore correct cursors for interactive elements */
+a, button, [role="button"], label[for], summary {
+  cursor: pointer;
+}
+
+input, textarea, select {
+  cursor: text;
+  user-select: text;
+}
+
+/* ===== Scroll Animations ===== */
+.js-loaded .animate-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity var(--transition-animation), transform var(--transition-animation);
+}
+
+.animate-on-scroll.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Responsive Media Queries ===== */
+
+/* Tablet: 768px and up */
+@media (min-width: 768px) {
+  .container {
+    padding: 0 32px;
+  }
+}
+
+/* Desktop: 1024px and up */
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 48px;
+  }
+}
+
+/* Wide: 1440px and up */
+@media (min-width: 1440px) {
+  .container {
+    padding: 0 64px;
+  }
+}

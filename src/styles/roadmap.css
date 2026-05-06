@@ -1,0 +1,41 @@
+.roadmap-section {
+  background-color: var(--color-very-light-teal);
+  padding: var(--spacing-section-v) 0;
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-grid-gap);
+}
+
+.roadmap-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.roadmap-card h3 {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.roadmap-card p {
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-body);
+}
+
+@media (min-width: 768px) {
+  .roadmap-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .roadmap-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
